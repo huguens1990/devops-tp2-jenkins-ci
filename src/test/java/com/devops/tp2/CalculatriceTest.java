@@ -36,6 +36,11 @@ class CalculatriceTest {
     }
 
     @Test
+    void testAdditionnerNegatifs() {
+        assertEquals(-2, calculatrice.additionner(-5, 3));
+    }
+
+    @Test
     void testDiviserParZero() {
         assertThrows(IllegalArgumentException.class, () -> calculatrice.diviser(10, 0));
     }

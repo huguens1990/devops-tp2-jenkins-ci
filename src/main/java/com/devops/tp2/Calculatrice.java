@@ -3,7 +3,7 @@ package com.devops.tp2;
 public class Calculatrice {
 
     public int additionner(int a, int b) {
-        return a - b; // Erreur volontaire pour test CI
+        return a + b;
     }
 
     public int soustraire(int a, int b) {
